@@ -1,3 +1,3 @@
 - blog:
 - axxesss: 
-[./memo]()
+[./memo](./memo/first.md)
